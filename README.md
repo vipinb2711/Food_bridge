@@ -1,3 +1,5 @@
+FOOD BRIDGE
+
 "Don't waste food when someone is waiting for a meal. Food Bridge connects surplus food with those who need it."
 
 Food Bridge is a web app where donors list surplus food, and people / NGOs in need and animal feeders find it, request it and collect it.
